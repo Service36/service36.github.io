@@ -59,4 +59,4 @@ layout: default
 ---
 
 Полный фото-кейс в блоге:
-https://service36.ru/blog/1612-iphone-12-zamena-akkumulyatora-pod-privyazku-voronezh/
+<https://service36.ru/blog/1612-iphone-12-zamena-akkumulyatora-pod-privyazku-voronezh/>
