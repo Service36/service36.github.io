@@ -4,7 +4,7 @@ title: "iPhone 15 Pro — замена задней крышки (оригина
 description: "Итог: утренний iPhone 15 Pro, задняя крышка разбита. Клиент попросил сделать как с завода. Поставил оригинальную крышку с разбора в цвете Black Titanium, узел в сборе. Новая проклейка, привязка через Ассистент ремонта. Итог 13500₽, ~2 часа, дата ремонта 2025-10-23. Деталь: оригинал с разбора, без царапин, в сборе с катушкой беспроводной зарядки, вспышкой и микрофоном. Привязка […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/2310-iphone15pro-zamena-zadney-kryshki-voronezh/"
+canonical_url: "https://service36.ru/blog/2310-iphone15pro-zamena-zadney-kryshki-voronezh/"
 date: "2025-10-23"
 tags:
   - "back glass"

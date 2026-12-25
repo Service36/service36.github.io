@@ -4,7 +4,7 @@ title: "iPhone 13: вздутие аккумулятора, выдавило д�
 description: "Коротко по ремонту В ремонт пришел iPhone 13, у которого аккумулятор вздулся настолько сильно, что полностью выдавил дисплей из корпуса и оторвал дисплейный модуль от пластиковой рамки. Сам дисплей удалось сохранить, рамку я переклеил, аккумулятор заменил. После привязки нового аккумулятора iPhone показал для него статус «Подлинная». Весь ремонт обошелся в 4500 ₽, работу по восстановлению […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/220926-iphone-13-vzdulsya-akkumulyator-vydavil-displey-voronezh/"
+canonical_url: "https://service36.ru/blog/220926-iphone-13-vzdulsya-akkumulyator-vydavil-displey-voronezh/"
 date: "2026-09-22"
 ---
 

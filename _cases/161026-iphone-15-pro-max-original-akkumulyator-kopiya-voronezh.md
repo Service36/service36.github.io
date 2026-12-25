@@ -4,7 +4,7 @@ title: "Замена аккумулятора iPhone 15 Pro Max: сервисн�
 description: "Коротко по ремонту В Сервис36.рф в Воронеже приехал iPhone 15 Pro Max на замену аккумулятора. Телефон собираются передать родственнику, поэтому клиент выбрал новый оригинальный сервисный аккумулятор Apple, который поставляется для профессионального ремонта. Заодно я сравнил его с качественными репликами и покажу, почему даже зелёная галочка «Подлинное» в настройках iPhone ещё не всегда гарантирует заводское происхождение […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/161026-iphone-15-pro-max-original-akkumulyator-kopiya-voronezh/"
+canonical_url: "https://service36.ru/blog/161026-iphone-15-pro-max-original-akkumulyator-kopiya-voronezh/"
 date: "2026-10-16"
 ---
 

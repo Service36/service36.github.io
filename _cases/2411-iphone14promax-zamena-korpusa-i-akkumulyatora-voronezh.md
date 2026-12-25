@@ -4,7 +4,7 @@ title: "iPhone 14 Pro Max — замена корпуса и аккумулят�
 description: "Итог: 24 ноября 2025 ко мне в мастерскую зашёл iPhone 14 Pro Max друга с разбитой задней крышкой. Чтобы аппарат пережил школьную эксплуатацию сына, мы поставили оригинальный корпус с разбора и оставили подлинный аккумулятор из донора, завершив работу через Ассистент ремонта. Модель: iPhone 14 Pro Max Что сделали: замена корпуса (оригинал с разбора) + установка […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/2411-iphone14promax-zamena-korpusa-i-akkumulyatora-voronezh/"
+canonical_url: "https://service36.ru/blog/2411-iphone14promax-zamena-korpusa-i-akkumulyatora-voronezh/"
 date: "2025-11-24"
 tags:
   - "back glass"

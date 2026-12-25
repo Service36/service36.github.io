@@ -4,7 +4,7 @@ title: "Замена заднего стекла iPhone 12 (китайский �
 description: "Итог: iPhone 12 оказался «китайским рефом» (в просторечии — реф, refurbished; US-версия LL/A с окном 5G). Полная разборка, снятие треснувшей крышки, чистка рамки, вклейка нового стекла на полиуретан, восстановление шайбы беспроводной зарядки и магнитных колец MagSafe, сборка и финальная проверка. Цена: 4 500 ₽, ~4 часа, гарантия 3 месяца. Корпус/стекло — неоригинал: типичные следы «рефа», […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/1410-zamena-zadnego-stekla-iphone12-voronezh/"
+canonical_url: "https://service36.ru/blog/1410-zamena-zadnego-stekla-iphone12-voronezh/"
 date: "2025-10-14"
 tags:
   - "back glass"

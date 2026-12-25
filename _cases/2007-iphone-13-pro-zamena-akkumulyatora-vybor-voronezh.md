@@ -4,7 +4,7 @@ title: "Замена аккумулятора iPhone 13 Pro — выбор за�
 description: "Коротко по ремонту 20 июля 2026 года ко мне принесли iPhone 13 Pro на замену аккумулятора. Клиент хотел максимально нормальный вариант без сообщения о неизвестной детали, поэтому после обсуждения выбрал аккумулятор за 5400 рублей, который проходит завершение ремонта и отображается в истории деталей и обслуживания со статусом «Подлинное». Работу выполнил примерно за час, на время […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/2007-iphone-13-pro-zamena-akkumulyatora-vybor-voronezh/"
+canonical_url: "https://service36.ru/blog/2007-iphone-13-pro-zamena-akkumulyatora-vybor-voronezh/"
 date: "2026-07-21"
 ---
 

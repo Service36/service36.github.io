@@ -4,7 +4,7 @@ title: "MacBook Air M5 или Pro M6: что выбрать в 2026 году"
 description: "Коротко: какой MacBook выгоднее в конце 2026 года? В ноябре 2026 года выбор между MacBook Air и MacBook Pro стал особенно интересным. После выхода 14-дюймового MacBook Pro с чипом M6 предыдущие модели начали дешеветь, а распродажи перед Чёрной пятницей ещё сильнее изменили разницу в цене. MacBook Air M5 с 16 ГБ памяти и SSD на […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/231126-macbook-air-m5-pro-m6-sravnenie/"
+canonical_url: "https://service36.ru/blog/231126-macbook-air-m5-pro-m6-sravnenie/"
 date: "2026-11-23"
 ---
 

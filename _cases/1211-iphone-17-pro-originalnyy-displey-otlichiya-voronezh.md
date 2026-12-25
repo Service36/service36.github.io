@@ -4,7 +4,7 @@ title: "iPhone 17 Pro: замена дисплея на AASP, статус «П�
 description: "Коротко по ремонту 12 ноября 2026 года я заменил разбитый дисплей iPhone 17 Pro в Сервис36.рф в Воронеже. Телефон купили буквально за несколько дней до падения. Клиенты хотели максимально качественный оригинал, поэтому установил новый сервисный дисплей Apple AASP. После привязки iPhone показал статус «Подлинное» с зелёной галочкой и датой ремонта. Замена обошлась в 37000 ₽ […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/1211-iphone-17-pro-originalnyy-displey-otlichiya-voronezh/"
+canonical_url: "https://service36.ru/blog/1211-iphone-17-pro-originalnyy-displey-otlichiya-voronezh/"
 date: "2026-11-12"
 ---
 

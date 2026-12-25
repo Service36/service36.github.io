@@ -4,7 +4,7 @@ title: "iPhone 15 Pro Max — замена аккумулятора (преми�
 description: "Итог: Давний знакомый клиент позвонил 14 октября 2025, обсуждали апгрейд на 17 против замены батареи. После анализа выбрали премиум батарею сервисный оригинал за 13500₽. Разобрал, снял старую, очистил посадку, установил новую с комплектными болтиками и прессом, обновил проклейку дисплея с праймером, прогрел и через Ассистент ремонта завершил калибровку. В iOS в разделе Настройки → Основные […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/1410-iphone15promax-zamena-akkumulyatora-voronezh/"
+canonical_url: "https://service36.ru/blog/1410-iphone15promax-zamena-akkumulyatora-voronezh/"
 date: "2025-10-14"
 tags:
   - "battery"

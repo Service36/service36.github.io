@@ -4,7 +4,7 @@ title: "iPhone 14: зарядка показывается, но процент 
 description: "Коротко по ремонту Этот iPhone 14 приехал ко мне в Сервис36.рф в Воронеже с необычным поведением зарядки: телефон показывал подключенное питание, иногда включался на 1%, но ток был около 0,16 А и затем падал до нуля. После вскрытия выяснилось, что аппарат восстановленный, REF, а на BMS аккумулятора установлена дополнительная прокси-плата. Подменный аккумулятор сразу дал нормальную […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/29-09-26-iphone-14-pokazyvaet-zaryadku-no-protsent-ne-rastet/"
+canonical_url: "https://service36.ru/blog/29-09-26-iphone-14-pokazyvaet-zaryadku-no-protsent-ne-rastet/"
 date: "2026-09-29"
 ---
 

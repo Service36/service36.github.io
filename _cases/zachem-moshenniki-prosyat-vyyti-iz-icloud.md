@@ -4,7 +4,7 @@ title: "Мошенники и выход из iCloud: чем опасен вхо
 description: "Коротко: зачем мошенникам ваш выход из iCloud Если для установки приложения, игры или программы для удалённой работы вас просят выйти из своего iCloud и войти в предоставленный посторонним человеком аккаунт Apple, остановитесь. При подключении iPhone к чужому основному аккаунту и включении «Локатора» владелец этого аккаунта может получить возможность удалённо блокировать устройство, определять его местоположение и […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/zachem-moshenniki-prosyat-vyyti-iz-icloud/"
+canonical_url: "https://service36.ru/blog/zachem-moshenniki-prosyat-vyyti-iz-icloud/"
 date: "2026-12-23"
 ---
 

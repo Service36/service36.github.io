@@ -4,7 +4,7 @@ title: "iPhone 16 Pro Max: переклейка стекла с сохранен
 description: "Коротко по ремонту На этом iPhone 16 Pro Max я заменил только разбитое стекло и сохранил родной дисплейный модуль. Сложность была в сильных сколах по нижнему краю, прямо возле матрицы, поэтому переклейка изначально шла с согласованным риском. В итоге дисплей и сенсор остались рабочими, а замена всего модуля не потребовалась. Ремонт в Сервис36.рф в Воронеже […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/100926-iphone-16-pro-max-perekleyka-stekla-voronezh/"
+canonical_url: "https://service36.ru/blog/100926-iphone-16-pro-max-perekleyka-stekla-voronezh/"
 date: "2026-09-10"
 ---
 

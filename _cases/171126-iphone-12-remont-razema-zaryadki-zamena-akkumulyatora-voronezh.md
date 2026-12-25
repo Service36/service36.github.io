@@ -4,7 +4,7 @@ title: "iPhone 12: восстановление разъёма и замена �
 description: "Коротко по ремонту В Сервис36.рф в Воронеже зашёл обычный iPhone 12 на замену аккумулятора. Заодно клиент пожаловался на разъём Lightning: кабель не вставлялся до конца и его приходилось шевелить. В результате я восстановил контактную группу и боковую прижимную площадку разъёма без замены нижнего шлейфа, а затем установил аккумулятор со статусом «Подлинное». Весь ремонт занял около […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/171126-iphone-12-remont-razema-zaryadki-zamena-akkumulyatora-voronezh/"
+canonical_url: "https://service36.ru/blog/171126-iphone-12-remont-razema-zaryadki-zamena-akkumulyatora-voronezh/"
 date: "2026-11-17"
 ---
 

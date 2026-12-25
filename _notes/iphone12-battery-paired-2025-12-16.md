@@ -3,6 +3,8 @@ title: "Notes: iPhone 12 Battery Replacement (Paired Workflow)"
 date: 2025-12-16
 device: iPhone 12
 type: battery
+layout: default
+lang: en
 ---
 
 ## Case goal

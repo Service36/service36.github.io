@@ -5,7 +5,7 @@ description: "Коротко по ремонту В этом случае я з�
 lang: ru
 device: iphone
 model: "iPhone 16 Plus"
-canonical: "https://service36.ru/blog/160926-iphone-16-plus-originalnyy-displey-za-chas-voronezh/"
+canonical_url: "https://service36.ru/blog/160926-iphone-16-plus-originalnyy-displey-za-chas-voronezh/"
 date: "2026-09-16"
 ---
 

@@ -2,7 +2,8 @@
 title: "iPhone 12: замена аккумулятора перед передачей телефона другому человеку"
 date: 2025-12-16
 tags: [iphone-12, аккумулятор, ремонт, voronezh, case]
-canonical: https://service36.ru/blog/1612-iphone-12-zamena-akkumulyatora-pod-privyazku-voronezh/
+canonical_url: https://service36.ru/blog/1612-iphone-12-zamena-akkumulyatora-pod-privyazku-voronezh/
+layout: default
 ---
 
 Привет! Я Денис, мастер и владелец Сервис36.рф (Воронеж).  

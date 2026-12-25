@@ -4,7 +4,7 @@ title: "Ремонт Face ID на iPhone 12: замена MOSFET по VCSEL"
 description: "Привет! Я — Денис, владелец и инженер Сервис36.рф. В этот раз ко мне попал iPhone 12 (A2403) после сторонней замены дисплея. Симптом: «Face ID недоступен», в настройках ошибка при попытке добавить лицо. Рассказываю, как я нашёл причину, что именно сгорело и как вернул Face ID к жизни.Если коротко: виновником оказался MOSFET-ключ по питанию VCSEL (Dot […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/2909-remont-faceid-iphone-12-voronezh/"
+canonical_url: "https://service36.ru/blog/2909-remont-faceid-iphone-12-voronezh/"
 date: "2025-09-29"
 tags:
   - "face id"

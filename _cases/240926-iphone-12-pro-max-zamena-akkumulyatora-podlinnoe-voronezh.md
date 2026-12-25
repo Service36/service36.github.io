@@ -4,7 +4,7 @@ title: "Замена аккумулятора iPhone 12 Pro Max — статус
 description: "Коротко по ремонту 24 сентября 2026 года я заменил аккумулятор на iPhone 12 Pro Max в Сервис36.рф в Воронеже. Клиент хотел максимально адекватный вариант и выбрал аккумулятор за 5500 ₽, который после завершения ремонта через Repair Assistant на этом аппарате получил статус «Подлинное» с зеленой галочкой. Телефон приехал без предварительной записи. На приемке я пообещал […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/240926-iphone-12-pro-max-zamena-akkumulyatora-podlinnoe-voronezh/"
+canonical_url: "https://service36.ru/blog/240926-iphone-12-pro-max-zamena-akkumulyatora-podlinnoe-voronezh/"
 date: "2026-09-24"
 ---
 

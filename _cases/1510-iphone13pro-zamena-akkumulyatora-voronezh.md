@@ -4,7 +4,7 @@ title: "iPhone 13 Pro — замена аккумулятора: 35 минут, 
 description: "Итог: утренний iPhone 13 Pro с просевшей автономностью. Сначала обновил до iOS 18.7.1 ради корректной калибровки, затем заменил аккумулятор на подлинную запчасть Apple и завершил ремонт через Ассистент ремонта. В iOS по пути Настройки → Основные → Об этом устройстве → История деталей и обслуживания отображается «подлинная», а в Сведения об аккумуляторе 100% после калибровки. […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/1510-iphone13pro-zamena-akkumulyatora-voronezh/"
+canonical_url: "https://service36.ru/blog/1510-iphone13pro-zamena-akkumulyatora-voronezh/"
 date: "2025-10-15"
 ---
 

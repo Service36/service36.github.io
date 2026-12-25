@@ -4,7 +4,7 @@ title: "Замена матрицы MacBook Pro M1 A2338"
 description: "Коротко по ремонту В ремонт зашёл MacBook Pro 13″ A2338 на процессоре M1 с разбитой матрицей. Вместо замены всей крышки я установил отдельную оригинальную LCD-матрицу с заменёнными поляризационными плёнками. Родную подсветку, камеру, плату TCON и алюминиевую крышку сохранил. После замены изображение восстановилось, True Tone работает, дополнительных калибровок не понадобилось. Матрица с работой обошлась в 35000 […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/261026-macbook-pro-m1-a2338-zamena-matritsy-voronezh/"
+canonical_url: "https://service36.ru/blog/261026-macbook-pro-m1-a2338-zamena-matritsy-voronezh/"
 date: "2026-10-26"
 ---
 

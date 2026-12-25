@@ -4,7 +4,7 @@ title: "Автономность iPhone: тесты и замена аккуму
 description: "Коротко: стоит ли менять аккумулятор iPhone? Если iPhone стал быстро разряжаться, но в остальном нормально работает, часто достаточно заменить изношенный аккумулятор. Необязательно покупать новый телефон только потому, что старый перестал доживать до вечера. В Сервис36.рф в Воронеже я предлагаю несколько вариантов замены: от недорогих совместимых аккумуляторов до новых сервисных оригиналов Apple. Проблема iPhone стал хуже […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/avtonomnost-iphone-testy-zamena-akkumulyatora/"
+canonical_url: "https://service36.ru/blog/avtonomnost-iphone-testy-zamena-akkumulyatora/"
 date: "2026-11-19"
 ---
 

@@ -9,6 +9,8 @@ tags:
   - "iPhone 15 Pro"
   - "замена аккумулятора"
   - "Воронеж"
+canonical_url: "https://service36.ru/blog/0112-iphone15pro-zamena-akkumulyatora-voronezh/"
+layout: default
 ---
 
 # iPhone 15 Pro замена аккумулятора под привязку в Воронеже

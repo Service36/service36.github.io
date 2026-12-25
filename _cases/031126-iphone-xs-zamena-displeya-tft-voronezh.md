@@ -4,7 +4,7 @@ title: "Замена дисплея iPhone X: установка TF Incell RJ з
 description: "Коротко по ремонту В мастерскую Сервис36.рф в Воронеже поступил iPhone XS с полностью разбитым дисплеем: стекло повреждено, матрица вышла из строя, изображения вообще не было. Чтобы вернуть телефон в рабочее состояние с минимальными затратами, я установил бюджетный дисплей TFT Incell RJ. Стоимость ремонта составила 2800 ₽, гарантия на дисплей — 1 месяц. Модель Apple iPhone […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/031126-iphone-xs-zamena-displeya-tft-voronezh/"
+canonical_url: "https://service36.ru/blog/031126-iphone-xs-zamena-displeya-tft-voronezh/"
 date: "2026-11-03"
 ---
 

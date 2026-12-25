@@ -4,7 +4,7 @@ title: "iPhone 16: замена вздутого аккумулятора и з�
 description: "Коротко по ремонту В Сервис36.рф в Воронеже принесли базовый iPhone 16 с разбитой задней крышкой и вздутым аккумулятором. Клиент также просил заменить камеру, поскольку внутри телефона что-то сильно гремело. Камера оказалась исправной, а источником шума стал вырвавшийся из крепления узел Face ID. Я заменил аккумулятор на оригинальный Apple с разборки, установил новую заднюю крышку и […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/131026-iphone-16-vzdulsya-akkumulyator-zamena-kryshki-voronezh/"
+canonical_url: "https://service36.ru/blog/131026-iphone-16-vzdulsya-akkumulyator-zamena-kryshki-voronezh/"
 date: "2026-10-13"
 ---
 

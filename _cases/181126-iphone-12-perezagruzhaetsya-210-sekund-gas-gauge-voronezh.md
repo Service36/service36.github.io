@@ -4,7 +4,7 @@ title: "iPhone 12 перезагружается каждые 3 минуты: р
 description: "Коротко по ремонту В Сервис36.рф в Воронеже принесли iPhone 12 на замену аккумулятора. Телефон периодически переставал определять батарею, показывал 0% состояния и перезагружался примерно каждые 210 секунд. В журналах panic-full обнаружились ошибки, связанные с Gas Gauge и отсутствием данных датчиков аккумулятора. Я подключил новый аккумулятор, проверил его в диагностическом режиме и убедился, что перезагрузки прекратились. […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/181126-iphone-12-perezagruzhaetsya-210-sekund-gas-gauge-voronezh/"
+canonical_url: "https://service36.ru/blog/181126-iphone-12-perezagruzhaetsya-210-sekund-gas-gauge-voronezh/"
 date: "2026-11-18"
 ---
 

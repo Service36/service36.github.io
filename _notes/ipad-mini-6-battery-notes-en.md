@@ -2,6 +2,7 @@
 title: "iPad mini 6: typical signs of a swollen battery"
 date: 2025-11-21
 layout: note
+lang: en
 ---
 
 ## Symptoms

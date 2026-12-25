@@ -4,7 +4,7 @@ title: "iPhone 13 Pro Max: замена back glass и восстановлени
 description: "Привет! Пишу от себя — я, Денис Коновалов, владелец и инженер Сервис36.рф. Поделюсь живым кейсом без воды и «маркетинга»: что приехало, что увидел при приёмке, какие подводные камни всплыли и как мы вернули аппарату голос. Как всё началось: клиент нас «не слышит», а собеседник — тоже В работу поступил iPhone 13 Pro Max с двумя […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/zamena-backglass-iphone-13pro-max-voronezh/"
+canonical_url: "https://service36.ru/blog/zamena-backglass-iphone-13pro-max-voronezh/"
 date: "2025-10-01"
 tags:
   - "iphone 13 max"

@@ -3,7 +3,8 @@ layout: case
 title: "iPhone Display and Battery Pairing: iOS 18 → 26.2.1"
 date: 2026-01-28
 category: other
-canonical: https://service36.ru/blog/privyazka-displeya-akkumulyatora-iphone-ios-262-2621/
+source_url: https://service36.ru/blog/privyazka-displeya-akkumulyatora-iphone-ios-262-2621/
+lang: en
 ---
 
 This document describes real-world behavior of iPhone display and battery pairing,

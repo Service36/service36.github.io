@@ -4,7 +4,7 @@ title: "MacBook Air A1932: не заряжается и тормозит пос�
 description: "Коротко по ремонту Этот MacBook Air A1932, по словам клиента, примерно пару лет пролежал без дела. После включения аккумулятор не заряжался вообще, а сам MacBook работал очень медленно. Старый аккумулятор A1965 оказался глубоко разряжен и уже начал физически разрушаться. Я заменил его на новый совместимый A1965. После ремонта зарядка восстановилась, а троттлинг полностью ушел. Модель […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/280926-macbook-air-a1932-ne-zaryazhaetsya-tormozit-posle-prostoya-voronezh/"
+canonical_url: "https://service36.ru/blog/280926-macbook-air-a1932-ne-zaryazhaetsya-tormozit-posle-prostoya-voronezh/"
 date: "2026-09-28"
 ---
 

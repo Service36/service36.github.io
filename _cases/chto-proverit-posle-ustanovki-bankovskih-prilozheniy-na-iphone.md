@@ -4,7 +4,7 @@ title: "Что проверить после установки банковск
 description: "Коротко: что проверить на iPhone после установки приложения банка Если вам установили СберБанк Онлайн, приложение Альфа-Банка, ВТБ или другого банка на iPhone, проверьте, какие аккаунты Apple остались на устройстве после установки. Особенно если телефон передавали сотруднику банка или стороннему специалисту. Откройте настройки iPhone и убедитесь, что в верхней части экрана указан ваш собственный аккаунт Apple. […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/chto-proverit-posle-ustanovki-bankovskih-prilozheniy-na-iphone/"
+canonical_url: "https://service36.ru/blog/chto-proverit-posle-ustanovki-bankovskih-prilozheniy-na-iphone/"
 date: "2026-12-24"
 ---
 

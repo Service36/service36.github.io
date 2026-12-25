@@ -5,7 +5,7 @@ description: "Коротко по ремонту В ремонт пришел iP
 lang: ru
 device: ipad
 model: "iPad Pro 11\" 2-го поколения, 2020, A2228"
-canonical: "https://service36.ru/blog/020926-ipad-pro-11-2020-zamena-stekla-voronezh/"
+canonical_url: "https://service36.ru/blog/020926-ipad-pro-11-2020-zamena-stekla-voronezh/"
 date: "2026-09-02"
 ---
 

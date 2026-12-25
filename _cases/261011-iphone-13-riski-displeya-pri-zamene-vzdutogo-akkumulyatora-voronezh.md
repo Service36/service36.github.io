@@ -4,7 +4,7 @@ title: "Замена вздутого аккумулятора iPhone 13: рис
 description: "Коротко по ремонту На очередном iPhone 13 аккумулятор вздулся настолько сильно, что вырвал дисплей из рамки. При замене аккумулятора был риск окончательно повредить OLED-матрицу, но дисплей удалось сохранить. Я восстановил его рамку без дополнительной оплаты, установил новый аккумулятор и завершил ремонт через Repair Assistant. Вся работа заняла 2 часа и обошлась в 3800 ₽ в […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/261011-iphone-13-riski-displeya-pri-zamene-vzdutogo-akkumulyatora-voronezh/"
+canonical_url: "https://service36.ru/blog/261011-iphone-13-riski-displeya-pri-zamene-vzdutogo-akkumulyatora-voronezh/"
 date: "2026-11-10"
 ---
 

@@ -4,7 +4,7 @@ title: "iPhone 16 Pro Max: ошибка 9 и замена NAND"
 description: "Вопросы об ошибке 9, NAND и дисплее LG Ошибка 9 на iPhone 16 Pro Max всегда означает неисправность NAND? Нет. Ошибка 9 может возникать при разных сбоях во время обновления или восстановления iPhone. В этом случае неисправность подтвердили сравнительной проверкой: с другой NAND телефон успешно прошивался, а с родной снова выдавал ошибку. В другом ремонте […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/021126-iphone-16-pro-max-oshibka-9-nand-mura-voronezh/"
+canonical_url: "https://service36.ru/blog/021126-iphone-16-pro-max-oshibka-9-nand-mura-voronezh/"
 date: "2026-11-02"
 ---
 

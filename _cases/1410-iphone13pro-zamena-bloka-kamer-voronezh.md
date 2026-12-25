@@ -4,7 +4,7 @@ title: "iPhone 13 Pro — замена блока тыловых камер"
 description: "Итог: после удара у iPhone 13 Pro запускался только телевик, широкий и основной были черными. Предложил не собирать «конструктор» из отдельных модулей, а заменить весь блок тыловых камер — оригинал с разборки. Поставил, откалибровал через Ассистент ремонта, статус в iOS — подлинная БУ. Все режимы съемки доступны, клиент забрал устройство через час. Стоимость: 7500₽, работа […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/1410-iphone13pro-zamena-bloka-kamer-voronezh/"
+canonical_url: "https://service36.ru/blog/1410-iphone13pro-zamena-bloka-kamer-voronezh/"
 date: "2025-10-14"
 tags:
   - "iphone 13 pro"

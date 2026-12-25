@@ -4,7 +4,7 @@ title: "iMac 2012: замена HDD на SSD и установка macOS Montere
 description: "Коротко по ремонту В Сервис36.рф в Воронеже поступил iMac 21,5″ Late 2012, который перестал нормально загружаться и очень медленно работал. Сначала удалось восстановить доступ к системе, чтобы владелец перенёс около 500 ГБ документов. После диагностики старого жёсткого диска решили модернизировать компьютер. Штатный HDD заменил на Samsung SSD объёмом 256 ГБ и установил macOS Monterey 12.7.6 […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/121026-imac-2012-zamena-hdd-na-ssd-macos-monterey/"
+canonical_url: "https://service36.ru/blog/121026-imac-2012-zamena-hdd-na-ssd-macos-monterey/"
 date: "2026-10-12"
 ---
 

@@ -4,7 +4,7 @@ title: "Замена дисплея iPhone 12 на JK In-Cell TFT — кейс (
 description: "Привет! Я, Денис Коновалов, владелец и инженер Сервис36.рф. Сегодня расскажу живой кейс по теме замена дисплея iPhone 12 — срочный ремонт, бюджетный по цене, с сохранением True Tone и аккуратным восстановлением корпуса. Клиент позвонил с классической болью: «экран поплыл, пошли нефтяные пятна, нужно быстро и недорого». Зарезервировал окно на сегодня, через 40 минут аппарат был […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/2909-nedorogaya-zamena-dispeya-iphone12-voronezh/"
+canonical_url: "https://service36.ru/blog/2909-nedorogaya-zamena-dispeya-iphone12-voronezh/"
 date: "2025-09-30"
 tags:
   - "display"

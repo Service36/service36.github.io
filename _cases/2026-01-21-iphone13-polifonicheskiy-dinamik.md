@@ -9,6 +9,8 @@ tags:
   - "iPhone 13"
   - "полифонический динамик"
   - "Воронеж"
+canonical_url: "https://service36.ru/blog/2101-iphone13-polifonicheskiy-dinamik-ne-rabotaet-voronezh/"
+layout: default
 ---
 
 # iPhone 13 — отказ полифонического динамика после удара

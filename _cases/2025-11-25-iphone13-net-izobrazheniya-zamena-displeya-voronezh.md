@@ -9,6 +9,8 @@ tags:
   - "iPhone 13"
   - "замена дисплея"
   - "Воронеж"
+canonical_url: "https://service36.ru/blog/2511-iphone13-net-izobrazheniya-zamena-displeya-voronezh/"
+layout: default
 ---
 
 # iPhone 13, нет изображения, замена дисплея

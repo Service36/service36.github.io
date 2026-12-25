@@ -4,7 +4,7 @@ title: "iPhone 13 Pro Max: замена заднего стекла и АКБ"
 description: "Коротко по ремонту В Сервис36.рф в Воронеже заменил заднее стекло и аккумулятор iPhone 13 Pro Max. Телефон уже ремонтировали раньше, задняя крышка оказалась не заводской установки. Старый аккумулятор Desay отработал 1341 цикл, сохранив 77% ёмкости. После установки нового аккумулятора iOS показала статус «Подлинное». Весь ремонт занял 3 часа и обошёлся в 9500 ₽. Модель iPhone […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/161126-iphone-13-pro-max-zamena-stekla-akkumulyatora-voronezh/"
+canonical_url: "https://service36.ru/blog/161126-iphone-13-pro-max-zamena-stekla-akkumulyatora-voronezh/"
 date: "2026-11-16"
 ---
 

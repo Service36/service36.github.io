@@ -4,7 +4,7 @@ title: "iPhone 13 — замена аккумулятора: Genuine, ~1 час,
 description: "Итог: утренний iPhone 13 с просевшей автономностью. Снял дисплей, аккуратно демонтировал штатный аккумулятор, очистил посадку, поставил новый аккумулятор подлинная запчасть Apple (Genuine), обновил проклейку дисплея с праймером и завершил калибровку через Ассистент ремонта. В iOS по пути Настройки → Основные → Об этом устройстве → История деталей и обслуживания отображается «подлинная» и дата ремонта 2025-10-15. […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/1510-iphone13-zamena-akkumulyatora-voronezh/"
+canonical_url: "https://service36.ru/blog/1510-iphone13-zamena-akkumulyatora-voronezh/"
 date: "2025-10-15"
 tags:
   - "battery"

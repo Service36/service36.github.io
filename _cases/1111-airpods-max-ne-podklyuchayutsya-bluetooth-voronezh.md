@@ -4,7 +4,7 @@ title: "AirPods Max (Lightning) не подключаются по Bluetooth: п
 description: "Коротко по ремонту В Сервис36.рф в Воронеже принесли Apple AirPods Max первого поколения с разъёмом Lightning. Наушники реагировали на зарядку, но не подключались по Bluetooth и не завершали сброс настроек. При диагностике обнаружил повреждённый разъём на электронной плате. После его восстановления обе чашки синхронизировались, наушники подключились к iPhone и снова заработали. Ремонт обошёлся в 2500 […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/1111-airpods-max-ne-podklyuchayutsya-bluetooth-voronezh/"
+canonical_url: "https://service36.ru/blog/1111-airpods-max-ne-podklyuchayutsya-bluetooth-voronezh/"
 date: "2026-11-11"
 ---
 

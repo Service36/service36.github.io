@@ -4,7 +4,7 @@ title: "MacBook Pro A2159: замена аккумулятора"
 description: "Коротко по ремонту В Сервис36.рф в Воронеже заменил аккумулятор на MacBook Pro 13″ 2019 года (A2159). Ноутбук работал только от зарядного устройства и сразу выключался при его отключении. Установил новый совместимый аккумулятор A2171. После замены macOS определяет батарею, показывает нормальное состояние и зарядка работает. Ремонт обошёлся в 9000 ₽ и занял 2,5 часа. Гарантия 3 […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/0911-macbook-pro-a2159-zamena-akkumulyatora-voronezh/"
+canonical_url: "https://service36.ru/blog/0911-macbook-pro-a2159-zamena-akkumulyatora-voronezh/"
 date: "2026-11-09"
 ---
 

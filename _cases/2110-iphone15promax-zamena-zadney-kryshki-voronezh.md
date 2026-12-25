@@ -4,7 +4,7 @@ title: "iPhone 15 Pro Max — замена задней крышки (Premium Lu
 description: "Итог: утренний iPhone 15 Pro Max с разбитой задней крышкой. Поставил Premium Lux реплику 1 к 1 с тонированными линзами камер, перенёс катушку MagSafe, вспышку и микрофон, обновил проклейки с праймером. По времени ~2 часа, стоимость 6600₽, дата ремонта 2025-10-21. Деталь: премиум совместимая крышка, внешний вид как оригинал. Функции: беспроводная зарядка и вспышка работают. История […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/2110-iphone15promax-zamena-zadney-kryshki-voronezh/"
+canonical_url: "https://service36.ru/blog/2110-iphone15promax-zamena-zadney-kryshki-voronezh/"
 date: "2025-10-21"
 ---
 

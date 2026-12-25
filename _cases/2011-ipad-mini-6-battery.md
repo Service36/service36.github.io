@@ -5,6 +5,7 @@ layout: case
 model: "iPad mini 6"
 price: "5900 ₽"
 time: "3.5 часа"
+canonical_url: "https://service36.ru/blog/1120-ipadmini6-zamena-akkumulyatora-voronezh/"
 ---
 
 # iPad mini 6 — замена аккумулятора, когда планшет работает только от зарядки

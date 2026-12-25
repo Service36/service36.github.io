@@ -4,7 +4,7 @@ title: "Ошибка 100 (06A6.0064) при обновлении iPhone 13: во
 description: "Коротко: можно ли восстановить iPhone после ошибки 100 без потери данных? В моём случае получилось. После неудачного обновления iPhone 13 до iOS 27.2.1 через Finder телефон перестал загружаться и оказался в режиме восстановления. Причиной ошибки 100 (06A6.0064) стала нехватка свободного пространства при установке системного компонента Cryptex. С помощью модифицированной утилиты idevicerestore удалось завершить обновление и […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/iphone-oshibka-100-vosstanovlenie-dannyh/"
+canonical_url: "https://service36.ru/blog/iphone-oshibka-100-vosstanovlenie-dannyh/"
 date: "2026-12-01"
 ---
 

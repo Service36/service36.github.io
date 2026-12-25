@@ -4,7 +4,7 @@ title: "iPhone 13: замена контроллера зарядки Tigris U40
 description: "Коротко по ремонту Принесли iPhone 13, который вообще не подавал признаков жизни. Не включался, не реагировал на кабель и беспроводную зарядку. До меня аппарат уже пытались ремонтировать в других сервисах. Проблема оказалась в материнской плате. Заменил контроллер зарядки Tigris U4000 и восстановил повреждённые элементы его обвязки. Телефон запустился, обычная и быстрая зарядка заработали. Ремонт платы […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/281026-iphone-13-ne-vklyuchaetsya-remont-platy-voronezh/"
+canonical_url: "https://service36.ru/blog/281026-iphone-13-ne-vklyuchaetsya-remont-platy-voronezh/"
 date: "2026-10-28"
 ---
 

@@ -4,7 +4,7 @@ title: "iPhone 13 Pro — замена системного шлейфа с ми
 description: "Итог: iPhone 13 Pro пришёл «немой» после самостоятельной чистки — в сервисе дунули сжатым воздухом, и микрофоны отвалились. Я заменил системный шлейф в сборе с микрофонами (оригинал с разборки), сделал герметизацию и проверил связь: диктофон, звонки, кружочки в WhatsApp и Telegram — всё слышно. Стоимость 4200₽, по времени ~2 часа, дата ремонта 2025-10-15. Причина: повреждение […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/1510-iphone13pro-remont-mikrofonov-voronezh/"
+canonical_url: "https://service36.ru/blog/1510-iphone13pro-remont-mikrofonov-voronezh/"
 date: "2025-10-15"
 tags:
   - "doc flex"

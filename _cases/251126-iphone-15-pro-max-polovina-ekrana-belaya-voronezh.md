@@ -4,7 +4,7 @@ title: "iPhone 15 Pro Max: половина экрана белая — ремо
 description: "Коротко по ремонту После удара на iPhone 15 Pro Max появились чёрные пятна, а затем половина экрана стала светиться белым. Изображение сохранилось только на части дисплея. Родная OLED-матрица получила механическое повреждение, поэтому восстановление дисплея в этом случае было нецелесообразно. В мастерской Сервис36.рф в Воронеже я заменил дисплейный модуль на совместимый Soft AMOLED с заявленной частотой […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/251126-iphone-15-pro-max-polovina-ekrana-belaya-voronezh/"
+canonical_url: "https://service36.ru/blog/251126-iphone-15-pro-max-polovina-ekrana-belaya-voronezh/"
 date: "2026-11-25"
 ---
 

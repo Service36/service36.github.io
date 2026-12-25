@@ -9,6 +9,8 @@ tags:
   - "MacBook Pro 13 A1708 (2017)"
   - "замена аккумулятора"
   - "Воронеж"
+canonical_url: "https://service36.ru/blog/2111-macbook-a1708-2017-zamena-akkumulyatora-voronezh/"
+layout: default
 ---
 
 # MacBook Pro 13 A1708 (2017) — замена аккумулятора в Воронеже

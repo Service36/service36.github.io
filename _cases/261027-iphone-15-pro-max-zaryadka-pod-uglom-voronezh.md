@@ -4,7 +4,7 @@ title: "iPhone 15 Pro Max — коррозия разъёма USB-C, замен�
 description: "Коротко по ремонту На iPhone 15 Pro Max зарядка появлялась только при сильном изгибе подключённого кабеля USB-C. Сам разъём выглядел совершенно чистым, но после разборки обнаружилась электрохимическая коррозия контактных соединений под компаундом. В Сервис36.рф в Воронеже я заменил нижний шлейф на оригинальный Apple с разборки. После ремонта зарядка полностью восстановилась. Модель iPhone 15 Pro Max […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/261027-iphone-15-pro-max-zaryadka-pod-uglom-voronezh/"
+canonical_url: "https://service36.ru/blog/261027-iphone-15-pro-max-zaryadka-pod-uglom-voronezh/"
 date: "2026-10-27"
 ---
 

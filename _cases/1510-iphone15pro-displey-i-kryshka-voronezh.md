@@ -4,7 +4,7 @@ title: "iPhone 15 Pro — замена дисплея и задней крышк
 description: "Итог: 15 Pro после сильного удара снизу: задняя крышка в крошку, дисплей полосит и половина не показывает. Поставил сервисный оригинальный дисплей, выполнил калибровку через Ассистент ремонта, статус в iOS «подлинная» с датой 2025-10-15. На тыл поставил премиум крышку 1:1. Итог по работам: 36000₽, время 2.5 часа. Дисплей: сервисный оригинал, Genuine, завершение через Ассистент ремонта. Крышка: […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/1510-iphone15pro-displey-i-kryshka-voronezh/"
+canonical_url: "https://service36.ru/blog/1510-iphone15pro-displey-i-kryshka-voronezh/"
 date: "2025-10-15"
 tags:
   - "back glass"

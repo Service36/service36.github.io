@@ -4,7 +4,7 @@ title: "MacBook Pro A1708 (2017) — замена аккумулятора"
 description: "MacBook Pro 13 A1708 (2017) — замена аккумулятора в Воронеже: 9300 ₽ и 3 часа Короткий ответ Принесли MacBook Pro A1708, который работал только от зарядки, с иконкой перечеркнутого аккумулятора и тугим тачпадом. Причина оказалась простой и неприятной — вздулся аккумулятор. Поменял батарею, проверил зарядку и собрал всё обратно, сохранив родной дисплей и корпус. Дата […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/2111-macbook-a1708-2017-zamena-akkumulyatora-voronezh/"
+canonical_url: "https://service36.ru/blog/2111-macbook-a1708-2017-zamena-akkumulyatora-voronezh/"
 date: "2025-11-21"
 tags:
   - "battery"

@@ -4,7 +4,7 @@ title: "Прочность стёкол iPhone: Ceramic Shield, Lens Tech, BIEL,
 description: "Коротко: насколько прочны стёкла iPhone после ремонта Заводские покровные стёкла современных iPhone представляют собой высокотехнологичные материалы, разработанные с учётом механической прочности, устойчивости к царапинам и оптических характеристик. Начиная с iPhone 12, Apple применяет Ceramic Shield. При переклейке дисплея сохраняется оригинальная матрица, а механические характеристики поверхности зависят уже от нового стекла, качества ламинации и состояния корпуса […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/prochnost-stekla-iphone-original-perekleyka/"
+canonical_url: "https://service36.ru/blog/prochnost-stekla-iphone-original-perekleyka/"
 date: "2026-12-02"
 ---
 

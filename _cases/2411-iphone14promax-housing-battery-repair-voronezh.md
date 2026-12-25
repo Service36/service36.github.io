@@ -10,6 +10,8 @@ tags:
   - "замена корпуса"
   - "установка подлинного аккумулятора"
   - "Воронеж"
+canonical_url: "https://service36.ru/blog/2411-iphone14promax-zamena-korpusa-i-akkumulyatora-voronezh/"
+layout: default
 ---
 
 # iPhone 14 Pro Max — замена корпуса и установка подлинного аккумулятора

@@ -9,6 +9,8 @@ tags:
   - "iPhone 14"
   - "восстановление фронтальной камеры"
   - "Воронеж"
+canonical_url: "https://service36.ru/blog/0312-iphone14-zamena-frontalnoj-kamery-voronezh/"
+layout: default
 ---
 
 # iPhone 14 восстановление фронтальной камеры и замена крышки

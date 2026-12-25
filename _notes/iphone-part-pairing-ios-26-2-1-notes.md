@@ -2,6 +2,8 @@
 title: "iOS 26.2.1 — iPhone Display & Battery Pairing Failure"
 date: 2026-01-28
 related_case: https://service36.ru/blog/privyazka-displeya-akkumulyatora-iphone-ios-262-2621/
+layout: default
+lang: en
 ---
 
 # iOS 26.2.1 — iPhone Display & Battery Pairing Failure (Technical Notes)

@@ -4,7 +4,7 @@ title: "iPhone 13 Pro: статус «Подлинное» после замен
 description: "Коротко по ремонту В этот раз ко мне приехал iPhone 13 Pro на замену аккумулятора. Старый заводской аккумулятор по данным JCID прошел уже 1600 циклов, а контроллер показывал остаточную емкость около 77%. Клиент выбрал вариант за 5500 ₽, который после завершения ремонта через Repair Assistant получил в iPhone статус «Подлинное» с зеленой галочкой. При этом […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/290926-iphone-13-pro-akkumulyator-status-podlinnoe/"
+canonical_url: "https://service36.ru/blog/290926-iphone-13-pro-akkumulyator-status-podlinnoe/"
 date: "2026-09-29"
 ---
 

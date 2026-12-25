@@ -4,7 +4,7 @@ title: "Apple Watch Ultra 2 против Ultra 1: отличия"
 description: "Apple Watch Ultra 2 имеют идентичный внешний дизайн с оригинальными Ultra, и многие основные функции и возможности остались прежними. Но что же их отличает? Читайте дальше, чтобы узнать, в чем разница между Apple Watch Ultra 2 и Ultra 1."
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/watch-ultra1vs2/"
+canonical_url: "https://service36.ru/blog/watch-ultra1vs2/"
 date: "2024-07-09"
 ---
 

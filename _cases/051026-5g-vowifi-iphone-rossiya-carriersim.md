@@ -4,7 +4,7 @@ title: "CarrierSIM: назначение альтернативного carrier 
 description: "На iPhone в России сложилась довольно странная ситуация. Телефон может аппаратно поддерживать 5G, VoLTE и звонки через Wi-Fi, оператор тоже может уже иметь эти технологии в своей сети, но нужного пункта в настройках нет или телефон просто не регистрируется в соответствующей сети.Особенно заметно это стало в 2026 году, когда в России появился уже не тестовый, […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/051026-5g-vowifi-iphone-rossiya-carriersim/"
+canonical_url: "https://service36.ru/blog/051026-5g-vowifi-iphone-rossiya-carriersim/"
 date: "2026-10-05"
 ---
 

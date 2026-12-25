@@ -4,7 +4,7 @@ title: "iPhone 13: замена аккумулятора через 9 месяц
 description: "Коротко по ремонту Этот iPhone 13 вернулся ко мне примерно через 9 месяцев после предыдущей замены аккумулятора. Старый аккумулятор за это время набрал 287 циклов, а тестер показал 2924 mAh и 91% от расчетной емкости. По просьбе клиента я установил другой вариант аккумулятора и завершил ремонт через Repair Assistant. После этого в истории деталей и […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/300926-iphone-13-akkumulyator-9-mesyatsev-287-ciklov/"
+canonical_url: "https://service36.ru/blog/300926-iphone-13-akkumulyator-9-mesyatsev-287-ciklov/"
 date: "2026-09-30"
 ---
 

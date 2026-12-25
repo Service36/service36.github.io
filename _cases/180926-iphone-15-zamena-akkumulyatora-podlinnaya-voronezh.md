@@ -4,7 +4,7 @@ title: "iPhone 15: замена аккумулятора со статусом �
 description: "Коротко по ремонту 18 сентября 2026 года я заменил аккумулятор на обычном iPhone 15 в Сервис36.рф в Воронеже. Клиент выбрал вариант за 5500 ₽, который после завершения ремонта через Repair Assistant появился в истории деталей и обслуживания со статусом «Подлинное». Аппарат приехал без записи, поэтому весь ремонт занял около 2,5 часа. Заодно удалось привести […]"
 lang: ru
 device: other
-canonical: "https://service36.ru/blog/180926-iphone-15-zamena-akkumulyatora-podlinnaya-voronezh/"
+canonical_url: "https://service36.ru/blog/180926-iphone-15-zamena-akkumulyatora-podlinnaya-voronezh/"
 date: "2026-09-21"
 ---
 
