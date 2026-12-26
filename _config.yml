@@ -21,3 +21,7 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
+
+header_pages:
+  - cases/index.md
+  - notes/index.md

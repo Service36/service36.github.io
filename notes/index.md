@@ -1,4 +1,3 @@
-
 ---
 title: "Notes — Service36"
 layout: default
