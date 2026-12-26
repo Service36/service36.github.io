@@ -8,6 +8,7 @@ tags:
   - "iPhone 15 Pro"
   - "battery replacement"
   - "Service36"
+source_url: https://service36.ru/blog/0112-iphone15pro-zamena-akkumulyatora-voronezh/
 ---
 
 ## Summary
@@ -38,4 +39,4 @@ An iPhone 15 Pro came in with around 87 percent reported battery health and roug
 When an iPhone 15 Pro still behaves well on the logic board side but clearly suffers from battery wear, a linked JCID zx pack can be a sensible middle ground. It integrates cleanly into iOS, keeps the service history consistent and restores predictable battery life, without the full cost of an AASP battery. For family hand me downs this is often the most rational mix of cost, behavior and expected lifetime.
 
 Full RU case in the Service36 blog:  
-👉 https://service36.ru/blog/0112-iphone15pro-zamena-akkumulyatora-voronezh/
+👉 [Original Russian article](https://service36.ru/blog/0112-iphone15pro-zamena-akkumulyatora-voronezh/)

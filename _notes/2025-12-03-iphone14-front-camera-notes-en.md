@@ -8,6 +8,7 @@ tags:
   - "iPhone 14"
   - "front camera restore"
   - "Service36"
+source_url: https://service36.ru/blog/0312-iphone14-zamena-frontalnoj-kamery-voronezh/
 ---
 
 ## Summary

@@ -9,6 +9,7 @@ tags:
   - "housing replacement"
   - "genuine battery pairing"
   - "Service36"
+source_url: https://service36.ru/blog/2411-iphone14promax-zamena-korpusa-i-akkumulyatora-voronezh/
 ---
 
 ## Summary
@@ -36,4 +37,4 @@ For iPhone 14 Pro Max rear-glass damage, the real decision is not “glass vs no
 When durability is the top priority, an original housing swap is usually the most stable long-term fix. If a genuine donor battery is used, finishing the repair through Apple’s Repair Assistant keeps iOS reporting consistent and reduces future diagnostics noise.
 
 Full RU case in the Service36 blog:  
-👉 https://service36.ru/blog/2411-iphone14promax-zamena-korpusa-i-akkumulyatora-voronezh/
+👉 [Original Russian article](https://service36.ru/blog/2411-iphone14promax-zamena-korpusa-i-akkumulyatora-voronezh/)

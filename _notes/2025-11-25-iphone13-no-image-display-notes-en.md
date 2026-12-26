@@ -8,6 +8,7 @@ tags:
   - "iPhone 13"
   - "display replacement"
   - "Service36"
+source_url: https://service36.ru/blog/2511-iphone13-net-izobrazheniya-zamena-displeya-voronezh/
 ---
 
 ## Summary
@@ -35,4 +36,4 @@ An iPhone 13 arrives with a black screen but still boots, rings and vibrates. Th
 When a phone repeatedly kills hard OLED panels after minor drops, replacing them with yet another GX module is usually a dead end. For users who drop their device more than occasionally, a genuine pulled display is a more stable long term choice. Pairing the display in software is not just cosmetic, it makes future diagnostics easier and keeps the device history honest.
 
 Full RU case in the Service36 blog:  
-👉 https://service36.ru/blog/2511-iphone13-net-izobrazheniya-zamena-displeya-voronezh/
+👉 [Original Russian article](https://service36.ru/blog/2511-iphone13-net-izobrazheniya-zamena-displeya-voronezh/)

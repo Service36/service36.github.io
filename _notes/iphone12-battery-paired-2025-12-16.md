@@ -5,6 +5,7 @@ device: iPhone 12
 type: battery
 layout: default
 lang: en
+source_url: https://service36.ru/blog/1612-iphone-12-zamena-akkumulyatora-pod-privyazku-voronezh/
 ---
 
 ## Case goal
@@ -50,4 +51,4 @@ Interpretation: not a dead battery, but 500+ cycles is meaningful mileage. Repla
 
 ## Media
 - Screenshot/photo evidence: https://service36.ru/wp-content/uploads/IMG_1865-scaled.webp
-- Public case link: https://service36.ru/blog/1612-iphone-12-zamena-akkumulyatora-pod-privyazku-voronezh/
+- Public case link: [Original Russian article](https://service36.ru/blog/1612-iphone-12-zamena-akkumulyatora-pod-privyazku-voronezh/)

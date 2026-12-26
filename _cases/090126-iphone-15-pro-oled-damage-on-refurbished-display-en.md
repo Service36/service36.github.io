@@ -8,6 +8,7 @@ tags:
   - "iPhone 15 Pro"
   - "display replacement"
   - "Service36"
+source_url: https://service36.ru/blog/1201-iphone-15-pro-zamena-displeya-kitayskaya-sim-peredelka-voronezh/
 ---
 
 ## Summary
@@ -37,4 +38,4 @@ OLED damage without visible glass break often indicates a refurbished display.
 Independent diagnostics are critical when dealing with secondary market devices.
 
 Full RU case in the Service36 blog:  
-👉 https://service36.ru/blog/1201-iphone-15-pro-zamena-displeya-kitayskaya-sim-peredelka-voronezh/
+👉 [Original Russian article](https://service36.ru/blog/1201-iphone-15-pro-zamena-displeya-kitayskaya-sim-peredelka-voronezh/)

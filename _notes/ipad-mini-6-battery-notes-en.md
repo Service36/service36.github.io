@@ -3,6 +3,7 @@ title: "iPad mini 6: typical signs of a swollen battery"
 date: 2025-11-21
 layout: note
 lang: en
+source_url: https://service36.ru/blog/1120-ipadmini6-zamena-akkumulyatora-voronezh/
 ---
 
 ## Symptoms

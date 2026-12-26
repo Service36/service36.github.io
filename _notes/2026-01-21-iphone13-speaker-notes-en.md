@@ -8,6 +8,7 @@ tags:
   - "iPhone 13"
   - "loudspeaker repair"
   - "Service36"
+source_url: https://service36.ru/blog/2101-iphone13-polifonicheskiy-dinamik-ne-rabotaet-voronezh/
 ---
 
 ## Summary
@@ -37,4 +38,4 @@ After drops affecting the lower frame, speaker failure is often mechanical, not 
 Electrical testing is essential before attempting cleaning or partial fixes.
 
 Full RU case in the Service36 blog:  
-👉 https://service36.ru/blog/2101-iphone13-polifonicheskiy-dinamik-ne-rabotaet-voronezh/
+👉 [Original Russian article](https://service36.ru/blog/2101-iphone13-polifonicheskiy-dinamik-ne-rabotaet-voronezh/)

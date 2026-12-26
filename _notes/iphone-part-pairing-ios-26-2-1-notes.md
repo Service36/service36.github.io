@@ -4,6 +4,7 @@ date: 2026-01-28
 related_case: https://service36.ru/blog/privyazka-displeya-akkumulyatora-iphone-ios-262-2621/
 layout: default
 lang: en
+source_url: https://service36.ru/blog/privyazka-displeya-akkumulyatora-iphone-ios-262-2621/
 ---
 
 # iOS 26.2.1 — iPhone Display & Battery Pairing Failure (Technical Notes)
@@ -125,3 +126,5 @@ Until further notice:
 **Expected resolution:** Future iOS update or server-side fix  
 
 This document will be updated if behavior changes.
+
+[Original Russian article on Service36.ru](https://service36.ru/blog/privyazka-displeya-akkumulyatora-iphone-ios-262-2621/)
