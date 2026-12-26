@@ -1,5 +1,7 @@
 ---
 layout: default
+published: false
+sitemap: false
 ---
 
 <main class="case">
