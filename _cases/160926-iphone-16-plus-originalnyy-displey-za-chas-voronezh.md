@@ -9,7 +9,7 @@ canonical_url: "https://service36.ru/blog/160926-iphone-16-plus-originalnyy-disp
 date: "2026-09-16"
 ---
 
-# Замена дисплея iPhone 16 Plus на оригинальный с разбора в Воронеже
+## Замена дисплея iPhone 16 Plus на оригинальный с разбора в Воронеже
 
 ## Кратко о кейсе
 

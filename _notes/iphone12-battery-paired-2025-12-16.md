@@ -8,6 +8,8 @@ lang: en
 source_url: https://service36.ru/blog/1612-iphone-12-zamena-akkumulyatora-pod-privyazku-voronezh/
 ---
 
+# Notes: iPhone 12 Battery Replacement (Paired Workflow)
+
 ## Case goal
 Battery replacement requested mainly because the phone was being handed over to another user. The objective was predictable battery life and a clean, non-alarming system status after repair.
 

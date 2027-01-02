@@ -9,7 +9,7 @@ canonical_url: "https://service36.ru/blog/020926-ipad-pro-11-2020-zamena-stekla-
 date: "2026-09-02"
 ---
 
-# Замена стекла iPad Pro 11 2020 A2228 в Воронеже
+## Замена стекла iPad Pro 11 2020 A2228 в Воронеже
 
 ## Кратко о кейсе
 

@@ -8,7 +8,7 @@ canonical_url: "https://service36.ru/blog/181126-iphone-12-perezagruzhaetsya-210
 date: "2026-11-18"
 ---
 
-# iPhone 12: перезагрузки каждые 210 секунд (Gas Gauge / Missing sensors)
+## iPhone 12: перезагрузки каждые 210 секунд (Gas Gauge / Missing sensors)
 
 Принесли iPhone 12 с проблемой периодических перезагрузок (примерно каждые 210 секунд) и отображением 0% состояния аккумулятора.
 

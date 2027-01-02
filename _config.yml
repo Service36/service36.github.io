@@ -25,3 +25,14 @@ plugins:
 header_pages:
   - cases/index.md
   - notes/index.md
+
+# Keep provider verification files accessible but out of the content sitemap.
+defaults:
+  - scope:
+      path: "google625f70bc4c76df35.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "yandex_8e5b67589a9f928c.html"
+    values:
+      sitemap: false
